@@ -4,6 +4,11 @@ Treat this like a blog about this math library I started to create. The main ide
 
 I hope you enjoy it!
 
+# Installation
+One of the key principles for this library was it to be easy to use. That imply it should also be easy to install, that's why I decided to keep it all in a single header, so you don't even need to clone it - you might as well just copy the contents and you're ready to go.
+
+There are couple of downsides to this approach though. First and foremost is the One Definition Rule - there needs to be a way to make sure that in all of your CPP files there is only one that will contain the function definitions.
+
 # Basic Data Types
 The core of this library is five classes: Vector2, Vector3, Matrix2x2, Matrix3x3 and Matrix4x4. Since I wanted it to be very basic, I decided that it will only include those data types. The reason for that is that having matrix or vector dimension as variable would drastically increase the complexity of the library, and I really wanted to avoid that. Plus, there is really no reason to have those, since they are barely used in game development.
 
