@@ -4,6 +4,9 @@ Treat this like a blog about this math library I started to create. The main ide
 
 I hope you enjoy it!
 
+# TODO
+* add Vector4 creation based on Vector3, etc., just like in HLSL
+
 # Considerations
 * Do I ever create 3x3 matrices for scale, rotation, etc? Or should it always be 4x4?
 * Do I ever keep position as Vector3 or always Vector4?
