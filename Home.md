@@ -6,6 +6,7 @@ I hope you enjoy it!
 
 # TODO
 * add Vector4 creation based on Vector3, etc., just like in HLSL
+* create transformation matrices in the form of Matrix4x4
 
 # Considerations
 * Do I ever create 3x3 matrices for scale, rotation, etc? Or should it always be 4x4?
