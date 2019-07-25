@@ -14,6 +14,8 @@ I hope you enjoy it!
   * This would require user to know that if w = 1 then it is a point, if w = 0 then it is a direction
 * Do I need casting from Vector3 to Vector4?
 * Do I create matrices or rather provide functions to manipulate them? (f.e. CreateRotationMatrix() or Rotate()?)
+* How to fulfill One Definition Rule? Inline? Force-Inline? Define?
+* Do I really need templates? Or maybe for simplicity just use floats everywhere?
 
 # Installation
 One of the key principles for this library was it to be easy to use. That imply it should also be easy to install, that's why I decided to keep it all in a single header, so you don't even need to clone it - you might as well just copy the contents and you're ready to go.
