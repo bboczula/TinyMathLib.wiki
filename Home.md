@@ -4,6 +4,12 @@ Treat this like a blog about this math library I started to create. The main ide
 
 I hope you enjoy it!
 
+# Considerations
+* Do I ever create 3x3 matrices for scale, rotation, etc? Or should it always be 4x4?
+* Do I ever keep position as Vector3 or always Vector4?
+* Do I need casting from Vector3 to Vector4?
+* Do I create matrices or rather provide functions to manipulate them? (f.e. CreateRotationMatrix() or Rotate()?)
+
 # Installation
 One of the key principles for this library was it to be easy to use. That imply it should also be easy to install, that's why I decided to keep it all in a single header, so you don't even need to clone it - you might as well just copy the contents and you're ready to go.
 
