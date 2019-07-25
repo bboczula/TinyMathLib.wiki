@@ -7,7 +7,7 @@ I hope you enjoy it!
 # Considerations
 * Do I ever create 3x3 matrices for scale, rotation, etc? Or should it always be 4x4?
 * Do I ever keep position as Vector3 or always Vector4?
- * I've seen position kepth in Vector3 and then explicitly casted to Vector4 with w = 1
+  * I've seen position kepth in Vector3 and then explicitly casted to Vector4 with w = 1
 * Do I need casting from Vector3 to Vector4?
 * Do I create matrices or rather provide functions to manipulate them? (f.e. CreateRotationMatrix() or Rotate()?)
 
